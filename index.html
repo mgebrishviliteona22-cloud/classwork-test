@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advo Legal Group – ადვოკატი თბილისში | იურიდიული მომსახურება</title>
+  <meta name="description" content="Advo Legal Group – პროფესიონალი ადვოკატები თბილისში. სამოქალაქო, სისხლის, კორპორატიული, უძრავი ქონებისა და საოჯახო სამართალი. კონსულტაციის დაჯავშნა." />
+  <meta name="keywords" content="ადვოკატი, ადვოკატი თბილისში, იურიდიული მომსახურება, საადვოკატო ოფისი, სისხლის სამართალი, სამოქალაქო სამართალი, კორპორატიული სამართალი, უძრავი ქონების სამართალი, საოჯახო სამართალი, Advo Legal Group" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Advo Legal Group – ადვოკატი თბილისში | იურიდიული მომსახურება" />
+  <meta property="og:description" content="პროფესიონალი ადვოკატები. სამოქალაქო, სისხლის, კორპორატიული და საოჯახო სამართალი. დაგვიკავშირდით." />
+  <meta property="og:locale" content="ka_GE" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Advo Legal Group",
+    "description": "პროფესიონალი იურიდიული მომსახურება თბილისში: სამოქალაქო, სისხლის, კორპორატიული, უძრავი ქონებისა და საოჯახო სამართალი.",
+    "url": "https://www.myadvo.ge",
+    "areaServed": { "@type": "Place", "name": "თბილისი, საქართველო" },
+    "telephone": "+995599429945",
+    "address": { "@type": "PostalAddress", "addressLocality": "თბილისი", "addressCountry": "GE" }
+  }
+  </script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* ===== NAVBAR ===== */
+    header {
+      background: white;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+
+    .logo {
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+    }
+
+    .logo span {
+      color: #b89b5e;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: nowrap;
+    }
+
+    .nav-links a {
+      font-family: "Cinzel", serif;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      font-size: 13px;
+      position: relative;
+      white-space: nowrap;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #b89b5e;
+      transition: width 0.2s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .cta-btn {
+      background: #b89b5e;
+      color: white !important;
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: none;
+      font-size: 14px;
+    }
+
+    /* Mobile Menu */
+    .menu-toggle {
+      display: none;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background:
+        linear-gradient(135deg, rgba(5, 16, 35, 0.92), rgba(21, 38, 70, 0.9)),
+        url("https://images.unsplash.com/photo-1521791136064-7986c2920216") center/cover no-repeat;
+      background-size: 115%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      color: white;
+      margin-top: 70px;
+      position: relative;
+      overflow: hidden;
+      animation: slowZoom 30s ease-in-out infinite alternate;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(184, 155, 94, 0.35), transparent 55%);
+      mix-blend-mode: screen;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 720px;
+      padding: 40px 0;
+    }
+
+    .hero-kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 10px;
+    margin-bottom: 20px;
+    color: var(--gold);
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 50px;
+      margin-bottom: 18px;
+      line-height: 1.1;
+      opacity: 0;
+      animation: fadeUp 0.8s ease-out forwards;
+      animation-delay: 0.25s;
+    }
+
+    .hero h1 .h1-regular {
+      font-weight: 500;
+    }
+
+    .hero h1 .h1-emphasis {
+      font-style: italic;
+      color: #d9c897;
+      font-weight: 700;
+      
+    }
+
+    .hero h1 .h1-strong {
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin-bottom: 28px;
+      font-size: 16px;
+      max-width: 560px;
+      color: #f3f3f3;
+      
+    }
+
+    .hero-subtitle {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.5;
+      opacity: 0;
+      animation: fadeUp 0.8s ease-out forwards;
+      animation-delay: 0.4s;
+    }
+
+    .hero-subtitle span {
+      color: #d9c897;
+    }
+
+    .hero-buttons {
+      opacity: 0;
+      animation: fadeUp 0.8s ease-out forwards;
+      animation-delay: 0.55s;
+    }
+
+    .hero-ornament-circle {
+      position: absolute;
+      right: 8%;
+      top: 18%;
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 1px solid rgba(217, 200, 151, 0.6);
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    .hero-ornament-line {
+      position: absolute;
+      left: 5%;
+      top: 22%;
+      width: 1px;
+      height: 220px;
+      background: linear-gradient(to bottom, #d9c897, transparent);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+
+
+
+    .hero-buttons a {
+      display: inline-block;
+      padding: 12px 22px;
+      margin-right: 10px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .primary-btn {
+      background: #b89b5e;
+      color: white;
+    }
+
+    .primary-btn:hover {
+      background: #a2874d;
+    }
+
+    .secondary-btn {
+      background: transparent;
+      border: 1px solid #f3f3f3;
+      color: #f3f3f3;
+    }
+
+    .secondary-btn:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* ===== GENERIC SECTION ===== */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-kicker {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 11px;
+      color: #b89b5e;
+      margin-bottom: 6px;
+    }
+
+    .section h2 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: #666;
+      font-size: 14px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    /* ===== CARDS (GENERIC GRID) ===== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    /* Two-column layout for sections, e.g. 4 ბარათიანი ბლოკები */
+    .cards-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Flex-based cards for services / why-us so რიგები იყოს ცენტრში */
+    .cards-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .cards-flex .card {
+      flex: 1 1 260px;
+      max-width: 320px;
+    }
+
+    .card {
+      background: white;
+      padding: 26px;
+      border-radius: 10px;
+      border: 1px solid #e4e4e4;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      text-align: left;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+      border-color: #d3c190;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .card small {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* ===== ATTORNEYS ===== */
+    .attorney-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    .attorney-card {
+      background: white;
+      padding: 24px;
+      border-radius: 10px;
+      border: 1px solid #e4e4e4;
+      text-align: left;
+    }
+
+    .attorney-name {
+      font-weight: 600;
+      margin-bottom: 4px;
+      text-align: center;
+    }
+
+    .attorney-role {
+      font-size: 13px;
+      color: #777;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-align: center;
+    }
+
+    .attorney-bio {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 8px;
+      text-align: justify;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 40px;
+      align-items: flex-start;
+    }
+
+    .contact-card {
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      border: 1px solid #e4e4e4;
+    }
+
+    .contact-card h3 {
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 18px;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px 11px;
+      border-radius: 6px;
+      border: 1px solid #d4d4d4;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      background-color: #fafafa;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #b89b5e;
+      box-shadow: 0 0 0 1px rgba(184, 155, 94, 0.25);
+      background-color: #fff;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .form-status {
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    .form-status.success {
+      color: #2f855a;
+    }
+
+    .form-status.error {
+      color: #c53030;
+    }
+
+    .contact-meta {
+      font-size: 14px;
+      color: #555;
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      border: 1px solid #e4e4e4;
+    }
+
+    .contact-meta h4 {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: #333;
+    }
+
+    .contact-meta p {
+      margin-bottom: 12px;
+    }
+
+    .contact-meta strong {
+      display: inline-block;
+      width: 80px;
+    }
+
+    .phone-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .phone-label {
+      white-space: nowrap;
+    }
+
+    .phone-numbers {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #1f3a5f;
+      color: white;
+      padding: 40px 0 24px;
+      margin-top: 40px;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    .footer-bottom {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #c3cede;
+      text-align: center;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .cards-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 230px;
+        padding: 18px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero {
+        text-align: left;
+        min-height: 80vh;
+      }
+
+      .hero h1 {
+        font-size: 30px;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+
+      .hero-buttons a {
+        margin-bottom: 8px;
+      }
+    }
+
+    @media (min-width: 992px) {
+      .cards-flex .card {
+        flex: 0 0 calc((100% - 2 * 25px) / 3);
+        max-width: none;
+      }
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slowZoom {
+      from {
+        transform: scale(1);
+      }
+      to {
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes scrollLine {
+      0% {
+        transform: scaleY(0);
+        transform-origin: top;
+      }
+      50% {
+        transform: scaleY(1);
+      }
+      100% {
+        transform: scaleY(0);
+        transform-origin: bottom;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">ADVO <span>LEGAL GROUP</span></div>
+      <div class="menu-toggle" onclick="toggleMenu()" aria-label="მენიუს გახსნა" role="button">☰</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">მთავარი</a>
+        <a href="#about">ჩვენს შესახებ</a>
+        <a href="#services">მომსახურება</a>
+        <a href="#why-us">რატომ ჩვენ</a>
+        <a href="#attorneys">ადვოკატები</a>
+        <a href="#contact" class="cta-btn">დაგვიკავშირდით</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <p class="hero-kicker">იურიდიული ფირმა · ADVO LEGAL GROUP</p>
+      <h1>
+        <span class="h1-emphasis">თქვენი სამართლებრივი ძალა</span>
+      </h1>
+      <p class="hero-subtitle">
+        ჩვენ ვთავაზობთ <span>სტრატეგიულ</span>, <span>პასუხისმგებლიან</span> და
+        <span>შედეგზე ორიენტირებულ</span> სამართლებრივ მომსახურებას ბიზნესისა და კერძო კლიენტებისთვის.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="primary-btn">📞 კონსულტაციის დაჯავშნა</a>
+        <a href="#services" class="secondary-btn">📄 ჩვენი მომსახურება</a>
+      </div>
+    </div>
+    <div class="hero-ornament-line"></div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">ჩვენს შესახებ</p>
+        <h2>Advo Legal Group – თქვენი საიმედო იურიდიული პარტნიორი</h2>
+        <p class="section-subtitle">
+          Advo Legal Group არის დამოუკიდებელი საადვოკატო გაერთიანება, რომელიც უზრუნველყოფს მაღალი ხარისხის იურიდიულ მომსახურებას.
+          ჩვენი მიზანია კლიენტებისთვის ეფექტური, სწრაფი და სტრატეგიული გადაწყვეტილებების შეთავაზება.
+        </p>
+      </div>
+      <div class="cards cards-2">
+        <div class="card">
+          <h3>პროფესიონალიზმი</h3>
+          <p>ჩვენი გუნდი შედგება გამოცდილი იურისტებისა და ადვოკატებისგან, რომლებიც მუდმივად ვითარდებიან.</p>
+        </div>
+        <div class="card">
+          <h3>გამოცდილება</h3>
+          <p>წარმატებით დასრულებული სამოქალაქო, სისხლისსამართლებრივი და კორპორატიული საქმეები.</p>
+        </div>
+        <div class="card">
+          <h3>ეთიკა</h3>
+          <p>კლიენტის ინტერესი, კონფიდენციალურობა და სამართლიანობა ჩვენი მთავარი ღირებულებებია.</p>
+        </div>
+        <div class="card">
+          <h3>შედეგზე ორიენტირება</h3>
+          <p>ყოველი საქმე მიმართულია პრაქტიკულ შედეგზე და კლიენტის მაქსიმალურ დაცვაზე.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES / PRACTICE AREAS -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">მსახურების მიმართულებები</p>
+        <h2>ჩვენი იურიდიული მომსახურება</h2>
+        <p class="section-subtitle">ვემსახურებით როგორც ფიზიკურ, ასევე იურიდიულ პირებს სხვადასხვა სამართლებრივ სფეროში.</p>
+      </div>
+      <div class="cards cards-flex">
+        <div class="card">
+          <h3>1️⃣ სამოქალაქო სამართალი</h3>
+          <p>ხელშეკრულებები, დავები, კომპენსაციები, ქონებრივი საკითხები.</p>
+        </div>
+        <div class="card">
+          <h3>2️⃣ სისხლის სამართალი</h3>
+          <p>დაცვა გამოძიებისა და სასამართლოს ეტაპზე.</p>
+        </div>
+        <div class="card">
+          <h3>3️⃣ კორპორატიული სამართალი</h3>
+          <p>კომპანიის რეგისტრაცია, იურიდიული მხარდაჭერა, კონტრაქტების მომზადება.</p>
+        </div>
+        <div class="card">
+          <h3>4️⃣ უძრავი ქონება</h3>
+          <p>ყიდვა-გაყიდვა, იპოთეკა, საკუთრების დავები.</p>
+        </div>
+        <div class="card">
+          <h3>5️⃣ საოჯახო სამართალი</h3>
+          <p>განქორწინება, ალიმენტი, მეურვეობა.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">რატომ ჩვენ?</p>
+        <h2>რატომ ირჩევენ Advo Legal Group-ს</h2>
+        <p class="section-subtitle">ჩვენი გუნდი აერთიანებს გამოცდილებას, პასუხისმგებლობასა და თანამედროვე სამართლებრივ ხედვას.</p>
+      </div>
+      <div class="cards cards-flex">
+        <div class="card">
+          <h3>✔ მრავალწლიანი გამოცდილება</h3>
+          <p>მრავალრიცხოვანი წარმატებული საქმეები სხვადასხვა სასამართლო ინსტანციაში.</p>
+        </div>
+        <div class="card">
+          <h3>✔ ინდივიდუალური მიდგომა</h3>
+          <p>ყოველი საქმე განიხილება დეტალურად, კლიენტის საჭიროებებიდან გამომდინარე.</p>
+        </div>
+        <div class="card">
+          <h3>✔ კონფიდენციალურობა</h3>
+          <p>კლიენტის ინფორმაცია მკაცრად დაცულია და არ განიხილება მესამე პირებთან.</p>
+        </div>
+        <div class="card">
+          <h3>✔ სწრაფი რეაგირება</h3>
+          <p>ოპერატიული კომუნიკაცია და სამართლებრივი დახმარება კრიტიკულ სიტუაციებში.</p>
+        </div>
+        <div class="card">
+          <h3>✔ გამჭვირვალე თანამშრომლობა</h3>
+          <p>წინასწარი ინფორმირება ხარჯებისა და შესაძლო რისკების შესახებ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATTORNEYS / TEAM -->
+  <section class="section" id="attorneys">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">ჩვენი გუნდი</p>
+        <h2>ვინ არიან ჩვენი ადვოკატები</h2>
+        <p class="section-subtitle">პროფესიონალი იურისტები, რომლებსაც შეგიძლიათ დაუკავშიროთ თქვენი ყველაზე მნიშვნელოვანი საკითხები.</p>
+      </div>
+      <div class="attorney-grid">
+        <div class="attorney-card">
+          <p class="attorney-name">შორენა კაპანაძე</p>
+          <p class="attorney-role">ადვოკატი</p>
+          <p class="attorney-bio">საქმიანობს სამოქალაქო, სისხლისა და კორპორატიული სამართლის მიმართულებით. წარმოადგენს კლიენტებს სასამართლოს ყველა ინსტანციაში და მოლაპარაკების პროცესში. გამოირჩევა სტრატეგიული აზროვნებითა და დეტალებზე ორიენტირებული მიდგომით.</p>
+        </div>
+        <div class="attorney-card">
+          <p class="attorney-name">ლია ხარაძე</p>
+          <p class="attorney-role">ადვოკატი</p>
+          <p class="attorney-bio">სპეციალიზდება სისხლის სამართალში. უზრუნველყოფს კლიენტების ინტერესების დაცვას როგორც სასამართლოს ყველა ინსტანციაში, ისე მოლაპარაკების ეტაპზე. გამოირჩევა სტრატეგიული ხედვითა და დეტალებზე ორიენტირებული მუშაობის სტილით.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">საკონტაქტო ინფორმაცია</p>
+        <h2>დაგვიკავშირდით</h2>
+        <p class="section-subtitle">დაგვიტოვეთ შეტყობინება და ჩვენი გუნდი მალევე დაგიკავშირდებათ.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-card">
+          <h3>საკონტაქტო ფორმა</h3>
+          <p>შეავსეთ ველები და მოგვწერეთ, რა საკითხით გჭირდებათ სამართლებრივი დახმარება.</p>
+          <form id="contact-form" action="https://formspree.io/f/mkovanzj" method="POST">
+            <div>
+              <label for="name">სახელი</label>
+              <input type="text" id="name" name="name" placeholder="თქვენი სახელი" required />
+            </div>
+            <div>
+              <label for="phone">ტელეფონი</label>
+              <input type="tel" id="phone" name="phone" placeholder="+995 5XX XXX XXX" />
+            </div>
+            <div>
+              <label for="email">ელფოსტა</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="message">შეტყობინება</label>
+              <textarea id="message" name="message" placeholder="მოკლედ აღწერეთ თქვენი სამართლებრივი საკითხი." required></textarea>
+            </div>
+            <button type="submit" class="primary-btn">გაგზავნა</button>
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+        <div class="contact-meta">
+          <h4>საკონტაქტო ინფორმაცია</h4>
+          <p>📍 <strong>მისამართი</strong> თბილისი, საქართველო</p>
+          <p class="phone-row">
+            <span class="phone-label">📞 <strong>ტელეფონი</strong></span>
+            <span class="phone-numbers">
+              <span>+995 599 42 99 45</span>
+              <span>+995 599 62 37 62</span>
+            </span>
+          </p>
+          <p>🕒 <strong>სამუშაო საათები</strong> ორშაბათი–პარასკევი · 10:00–18:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h4>Advo Legal Group</h4>
+          <p>თბილისი, საქართველო</p>
+        </div>
+        <div>
+          <h4>ნავიგაცია</h4>
+          <a href="#home">მთავარი</a><br />
+          <a href="#about">ჩვენს შესახებ</a><br />
+          <a href="#services">მსახურება</a><br />
+          <a href="#contact">დაგვიკავშირდით</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Advo Legal Group © <span id="year"></span> · ყველა უფლება დაცულია.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+
+    // Close mobile menu when clicking a nav link
+    document.addEventListener("click", function (e) {
+      const nav = document.getElementById("navLinks");
+      if (e.target.closest("#navLinks a")) {
+        nav.classList.remove("active");
+      }
+    });
+
+    // Dynamic year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Contact form submission via Formspree (AJAX)
+    const contactForm = document.getElementById("contact-form");
+    const formStatus = document.getElementById("form-status");
+
+    if (contactForm && formStatus) {
+      contactForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        formStatus.textContent = "გაგზავნა მიმდინარეობს...";
+        formStatus.className = "form-status";
+
+        const data = new FormData(contactForm);
+
+        try {
+          const response = await fetch(contactForm.action, {
+            method: contactForm.method,
+            body: data,
+            headers: { Accept: "application/json" },
+          });
+
+          if (response.ok) {
+            formStatus.textContent = "შეტყობინება წარმატებით გაიგზავნა. მადლობა!";
+            formStatus.classList.add("success");
+            contactForm.reset();
+          } else {
+            formStatus.textContent = "დაფიქსირდა შეცდომა. გთხოვთ, სცადოთ მოგვიანებით.";
+            formStatus.classList.add("error");
+          }
+        } catch (err) {
+          formStatus.textContent = "ქსელური შეცდომა. გადაამოწმეთ ინტერნეტი და სცადეთ ისევ.";
+          formStatus.classList.add("error");
+        }
+      });
+    }
+  </script>
+</body>
+</html>
